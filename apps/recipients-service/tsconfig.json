@@ -2,7 +2,13 @@
   "extends": "../../tsconfig.json",
   "compilerOptions": {
     "outDir": "./dist",
-    "rootDir": "./src"
+    "rootDir": "./src",
+    "baseUrl": "../../",
+    "paths": {
+      "@fastfeet/core": ["packages/core/src"],
+      "@fastfeet/auth": ["packages/auth/src"],
+      "@fastfeet/database": ["packages/database/src"]
+    }
   },
   "include": ["src/**/*"]
 }

@@ -3,8 +3,11 @@
   "compilerOptions": {
     "outDir": "./dist",
     "rootDir": "./src",
+    "baseUrl": "../../",
     "paths": {
-      "@/*": ["./src/*"]
+      "@fastfeet/core": ["packages/core/src"],
+      "@fastfeet/auth": ["packages/auth/src"],
+      "@fastfeet/database": ["packages/database/src"]
     }
   },
   "include": ["src/**/*"]

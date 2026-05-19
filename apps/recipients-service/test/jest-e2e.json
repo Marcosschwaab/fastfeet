@@ -1,0 +1,23 @@
+{
+  "moduleFileExtensions": ["js", "json", "ts"],
+  "rootDir": ".",
+  "testEnvironment": "node",
+  "testRegex": ".e2e-spec.ts$",
+  "transform": {
+    "^.+\\.(t|j)s$": ["ts-jest", {
+      "tsconfig": {
+        "module": "commonjs",
+        "esModuleInterop": true,
+        "allowSyntheticDefaultImports": true,
+        "strict": true,
+        "skipLibCheck": true,
+        "noImplicitAny": false
+      }
+    }]
+  },
+  "moduleNameMapper": {
+    "^@fastfeet/core$": "<rootDir>/../../../packages/core/src/index.ts",
+    "^@fastfeet/auth$": "<rootDir>/../../../packages/auth/src/index.ts",
+    "^@fastfeet/database$": "<rootDir>/../../../packages/database/src/index.ts"
+  }
+}
